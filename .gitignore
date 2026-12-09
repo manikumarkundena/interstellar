@@ -1,0 +1,5 @@
+interstellar
+*.o
+*.exe
+*.out
+*Zone.Identifier*
